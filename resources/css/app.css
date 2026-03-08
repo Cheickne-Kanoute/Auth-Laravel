@@ -1,0 +1,26 @@
+/* Minimal app styles — Tailwind CDN is used for utilities */
+
+:root {
+    --brand: #6366F1;
+    --bg: #f9fafb;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Small helper for centered cards */
+
+.card {
+    background: #fff;
+    border-radius: .5rem;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+    padding: 1rem
+}
